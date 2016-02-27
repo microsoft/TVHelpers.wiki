@@ -7,7 +7,7 @@ In this section
 
 Demonstrates how to customize the CSS for the MediaPlayer class in your app.
 
-Customizing Buttons  
+[Customizing Buttons](https://github.com/Microsoft/TVHelpers/wiki/Customizing-Buttons)    
 
 Tells you how to add, hide, or disable buttons in the MediaPlayer.
 
