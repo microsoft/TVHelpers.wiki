@@ -120,8 +120,13 @@ Example:
 
 ###Events
 **focuschanging**  
-Occurs when the automatic focus algorithm is about to set focus. You can call preventDefault() on the event object to stop the algorithm from settings focus. Or you can hook this event to execute custom code before focus gets set.
+Occurs when the automatic focus algorithm is about to set focus. You can call preventDefault() on the event object to stop the algorithm from settings focus. Or you can hook this event to execute custom code before focus gets set.   
 
+_Event args_
+Detail
+An object containing the following properties:  
+* nextFocusElement - An HTMLElement representing the element that is about to receive focus
+* keyCode - The keyCode that initiated the focus movement
 
 `function onfocuschanging(eventArgs) { /* Your code */ }`  
 
