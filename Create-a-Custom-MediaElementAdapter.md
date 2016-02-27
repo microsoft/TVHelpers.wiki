@@ -1,6 +1,6 @@
 This topic discusses the MediaElementAdapter class and describes the necessary steps to add a custom MediaElementAdapter object to your app. This object acts as an interface between your media and your MediaPlayer object. MediaPlayer never directly relays commands to the audio or video tag. It relays the commands to the MediaElementAdapter object, which is responsible for performing the action. When you create a MediaPlayer object, it creates a default MediaElementAdapter object to use as the interface. 
 
-![](https://raw.githubusercontent.com/Microsoft/TVHelpers/master/tvjs/misc/imagesfordocs/mediaelementadapter_organization.png)
+![](https://raw.githubusercontent.com/Microsoft/TVHelpers/master/tvjs/misc/imagesfordocs/mediaelementadapter_organization.png?token=AGFpTKh-ekJ2LBq1LIcIWT-FLxGpNJ-Oks5W2vk9wA%3D%3D)
 Figure 1.  MediaElementAdapter organization
  
 Figure 1 demonstrates what happens when the user presses the play button for the MediaPlayer object. MediaElementAdapter relays the play command to a video tag. This causes the video to begin playing. 
