@@ -6,23 +6,23 @@ _Type_ number
 Gets or sets the live time.  
 
 **isLive**  
-_Type_ boolean
+_Type_ boolean  
 Gets or sets whether the content is a live stream.  
   
 **isPauseAllowed**  
-_Type_ boolean
+_Type_ boolean  
 Gets or sets a value that specifies whether the pause method can be executed.  
   
 **isPlayAllowed**  
-_Type_ boolean
+_Type_ boolean 
 Gets or sets a value that specifies whether the play method can be executed.  
    
 **isSeekAllowed**  
-_Type_ boolean
+_Type_ boolean  
 Gets or sets a value that specifies whether the seek method can be executed.  
  
 **mediaElement**  
-_Type_ HTMLElement
+_Type_ HTMLElement  
 Gets or sets a value the underlying media element. This is a video tag.  
 
 ###Methods
