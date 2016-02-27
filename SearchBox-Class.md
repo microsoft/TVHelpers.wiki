@@ -13,9 +13,11 @@ Creates a new SearchBox.
 
 ###Properties  
 **element**  
+_Type_ HTMLElement    
 Gets the element that contains the SearchBox.  
 
 **placeholderText**  
+_Type_ string   
 Gets or sets the default text for the SearchBox control.  
 queryText Gets or sets the query text that the user entered into the SearchBox control.  
 
