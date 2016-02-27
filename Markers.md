@@ -9,13 +9,13 @@ When you add a marker, you have the option to make it visible to the users. You 
 
 When you add a marker, you indicate the type of marker that you would like to add. There are three different types of markers that you can add: 
 
-• advertisement marker 
+* advertisement marker 
 
 
-• chapter marker 
+* chapter marker 
 
 
-• custom marker 
+* custom marker 
 
 
 The three different markers all generate the same event when they are reached. You can use the different types to make your app respond differently based on the type of marker that is reached. In addition, only chapter markers are connected to the chapterSkipBack and chapterSkipForward methods. 
