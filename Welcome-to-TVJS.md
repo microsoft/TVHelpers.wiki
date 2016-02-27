@@ -12,3 +12,12 @@ A control for interacting with scrollable text or other UI elements with a contr
 
 ###[SearchBox](https://github.com/Microsoft/TVHelpers/wiki/SearchBox-Class)
 A control that provides a search UI optimized for the TV.
+
+###API Reference  
+* [TVJS.DirectionalNavigation](https://github.com/Microsoft/TVHelpers/wiki/DirectionalNavigation)
+* [TVJS.MarkerType](https://github.com/Microsoft/TVHelpers/wiki/MarkerType)  
+* [TVJS.MediaCommand](https://github.com/Microsoft/TVHelpers/wiki/MediaCommand)    
+* [TVJS.MediaElementAdapter](https://github.com/Microsoft/TVHelpers/wiki/MediaElementAdapter)  
+* [TVJS.MediaPlayer](https://github.com/Microsoft/TVHelpers/wiki/MediaPlayer-Reference)    
+* [TVJS.SearchBox](https://github.com/Microsoft/TVHelpers/wiki/SearchBox-Class)       
+* [TVJS.ScrollViewer](https://github.com/Microsoft/TVHelpers/wiki/ScrollViewer-Class)   
