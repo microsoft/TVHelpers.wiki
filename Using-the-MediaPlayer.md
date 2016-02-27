@@ -3,10 +3,10 @@ If your app uses the MediaPlayer class, there will be some common scenarios that
 In this section
 
 
-Adjusting the Start Time
+[Adjusting the Start Time](https://github.com/Microsoft/TVHelpers/wiki/Adjusting-the-Start-Time)  
 
 Explains how to start playing media from a specific time.
 
-Changing the Media
+[Changing the Media](https://github.com/Microsoft/TVHelpers/wiki/Changing-the-Media)  
 
 Explains how to dynamically change the media source.
