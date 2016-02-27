@@ -5,8 +5,6 @@ Markers are elements that can be placed on your timeline. They are specific poin
 When you add a marker, you have the option to make it visible to the users. You can also create a custom marker if you want a marker to have a different appearance than the default. For an example of how to customize the appearance of a marker, see MediaPlayer.addMarker Method. 
 
 **Types of markers**   
-
-
 When you add a marker, you indicate the type of marker that you would like to add. There are three different types of markers that you can add: 
 
 * advertisement marker  
