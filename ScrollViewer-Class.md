@@ -10,11 +10,11 @@ Creates a new ScrollViewer.
 
 ###Properties   
 **element**   
-_Type_ HTMLElement
+_Type_ HTMLElement   
 The element that contains the ScrollViewer.  
 
 **scrollMode**   
-_Type_ TVJS.ScrollMode
+_Type_ TVJS.ScrollMode   
 Indicates the type of content in the ScrollViewer. That indicates how it will scroll. 
 
 
