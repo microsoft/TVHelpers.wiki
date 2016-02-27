@@ -1,6 +1,6 @@
 An enumeration of possible media commands (eg. play, pause, etc).
 
-_type_ string
+_type_ string   
 Namespace: TVJS.MediaCommand  
 
 **chapterSkipBack**  
