@@ -1,16 +1,30 @@
 Provides automatic focus handling. 
-Expand imageMethods
 
+###Methods   
+**findNextFocusElement(direction, options)**   
+Programmatically determines the next element that should receive input focus without moving focus.  
 
+direction  
+_Type_ string   
+Specifies the direction to move focus. The value can be one of the following strings:  
+* "left"
+* "right"
+* "up"
+* "down"
 
+options
+_Type_ Object   
+An object with the following properties:
+* 
 
+**moveFocus(direction, options)**   
+The same as findNextFocusElement except it also sets focus.  
 
+direction  
+See findNextFocusElement  
 
-Name
-
-Description
-
-findNextFocusElement Determines the next element that should receive input focus, based on the current focus location and a key code that represents a navigation direction.  
+options  
+See findNextFocusElement  
 
 Expand imageProperties
 
