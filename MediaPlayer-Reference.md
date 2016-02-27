@@ -808,4 +808,38 @@ JavaScript
 `                false);`   
 
 
+**targettimeupdate**   
+Event that indicates the targetCurrentTime changed.  
+
+Code sample  
+`// addEventListener syntax`  
+`mediaPlayer.addEventListener("targettimeupdate", ontargettimeupdate);`  
+`mediaPlayer.removeEventListener("targettimeupdate", ontargettimeupdate);`  
+
+Event information  
+Synchronous 	Yes   
+Bubbles 	Yes   
+Cancelable 	No  
+
+**thumbnailrequest**   
+Event signaling that there was a request for a thumbnail.  
+
+Code sample  
+`// addEventListener syntax`  
+`mediaPlayer.addEventListener("thumbnailrequest", onthumbnailrequest);`  
+`mediaPlayer.removeEventListener("thumbnailrequest", onthumbnailrequest);`  
+
+Event information  
+Synchronous 	Yes   
+Bubbles 	Yes   
+Cancelable 	No  
+
+This event signals a request for a thumbnail corresponding to a specific time in the video. That time is stored in the eventArgs.currentTime. This event also contains information about the current playback rate in eventArgs.playbackRate.
+In order to update the thumbnail, update the value of thumbnailImage.  
+Note
+The currentTime and playbackRate properties in eventArgs are not the same as the current time and playback rate values for the associated video tag. When you are displaying thumbnails during a rewind or fast forward action, the video tag pauses the media and its current time remains unchanged.  
+
+
+
+
    
