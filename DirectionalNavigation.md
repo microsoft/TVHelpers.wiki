@@ -1,5 +1,6 @@
 Directional navigation handling is a feature that provides automatic focus navigation for TV apps. 
-In this section
+
+###In this section
 
 [DirectionalNavigation Overview](https://github.com/Microsoft/TVHelpers/wiki/DirectionalNavigation-Overview)     
 Describes automatic directional focus handling. 
