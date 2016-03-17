@@ -1,7 +1,7 @@
-The topics in this section provide detailed information about the MediaPlayer class, as well as directions on how to integrate it into your app. 
+The topics in this section provide detailed information about the [MediaPlayer](https://github.com/Microsoft/TVHelpers/wiki/MediaPlayer-Reference) class, as well as directions on how to integrate it into your app. 
  
 
-In this section
+###In this section
 
 [Adding a MediaPlayer](https://github.com/Microsoft/TVHelpers/wiki/How-to:-Add-a-Basic-Media-Player-Using-Code)
 
