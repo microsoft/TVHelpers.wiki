@@ -1,6 +1,6 @@
-The MediaPlayer class has several features incorporated into it that you can leverage and take advantage of. This section explains some of the features and how to use them in your app. 
+The [MediaPlayer](https://github.com/Microsoft/TVHelpers/wiki/MediaPlayer-Reference) class has several features incorporated into it that you can leverage and take advantage of. This section explains some of the features and how to use them in your app. 
 
-In this section
+###In this section
 
 
 [Closed Captioning](https://github.com/Microsoft/TVHelpers/wiki/Closed-captioning)  
