@@ -112,75 +112,75 @@ function updateTrackSkipButtons() {
     }  
 }  
 
-            // Initialize variables  
-            var videos = document.getElementsByTagName("video");  
-            previousMediaElement = videos[0];  
-            currentMediaElement = videos[1];  
-            nextMediaElement = videos[2];  
-            mediaPlayer = document.getElementById("myMediaPlayer").tvControl;  
+// Initialize variables  
+var videos = document.getElementsByTagName("video");  
+previousMediaElement = videos[0];  
+currentMediaElement = videos[1];  
+nextMediaElement = videos[2];  
+mediaPlayer = document.getElementById("myMediaPlayer").tvControl;  
   
-            // Set up the initial values  
-            if (currentPlaylistItem > 0) {  
-                previousMediaElement.src="playList[currentPlaylistItem" - 1];  
-                previousMediaElement.load();  
-            }  
-            else {  
-                previousMediaElement.src="null;"  
-            }  
+// Set up the initial values  
+if (currentPlaylistItem > 0) {  
+    previousMediaElement.src="playList[currentPlaylistItem" - 1];  
+    previousMediaElement.load();  
+}  
+else {  
+    previousMediaElement.src="null;"  
+}  
    
-            currentMediaElement.src="playList[currentPlaylistItem];"  
+currentMediaElement.src="playList[currentPlaylistItem];"  
   
-            if (currentPlaylistItem < playList.length - 1) {  
-                nextMediaElement.src="playList[currentPlaylistItem" + 1];  
-                nextMediaElement.load();  
-            }  
-            else {  
-                nextMediaElement.src="null;"  
-            }  
+if (currentPlaylistItem < playList.length - 1) {  
+    nextMediaElement.src="playList[currentPlaylistItem" + 1];  
+    nextMediaElement.load();  
+}  
+else {  
+    nextMediaElement.src="null;"  
+}  
   
-            // Update the media elements' display state and track buttons  
-            updateMediaElements();  
-            updateTrackSkipButtons();  
+// Update the media elements' display state and track buttons  
+updateMediaElements();  
+updateTrackSkipButtons();  
   
-            // We need to override the previousTrack and nextTrack methods  
-            // on the mediaElementAdapter  
-            mediaPlayer.mediaElementAdapter.previousTrack = function () {  
+// We need to override the previousTrack and nextTrack methods  
+// on the mediaElementAdapter  
+mediaPlayer.mediaElementAdapter.previousTrack = function () {  
   
-                // Update the playlist item  
-                currentPlaylistItem--;  
+    // Update the playlist item  
+    currentPlaylistItem--;  
   
-                // update our media elements  
-                nextMediaElement.src="currentMediaElement.src;"  
-                currentMediaElement.src="previousMediaElement.src;"  
-                if (currentPlaylistItem > 0) {  
-                    previousMediaElement.src="playList[currentPlaylistItem" - 1];  
-                }  
-                else {  
-                    previousMediaElement.src="null;"  
-                }  
+    // update our media elements  
+    nextMediaElement.src="currentMediaElement.src;"  
+    currentMediaElement.src="previousMediaElement.src;"  
+    if (currentPlaylistItem > 0) {  
+        previousMediaElement.src="playList[currentPlaylistItem" - 1];  
+    }  
+    else {  
+        previousMediaElement.src="null;"  
+    }  
   
-                // Update the media elements' display state and track buttons  
-                updateMediaElements();  
-                updateTrackSkipButtons();  
-            };  
+    // Update the media elements' display state and track buttons  
+    updateMediaElements();  
+    updateTrackSkipButtons();  
+};  
   
-            mediaPlayer.mediaElementAdapter.nextTrack = function () {  
+mediaPlayer.mediaElementAdapter.nextTrack = function () {  
   
-                // Update the playlist item  
-                currentPlaylistItem++;  
+    // Update the playlist item  
+    currentPlaylistItem++;  
    
-                // update our media elements  
- previousMediaElement.src="currentMediaElement.src;" 
-                currentMediaElement.src="nextMediaElement.src;"  
-                if (currentPlaylistItem < playList.length - 1) {  
-                    nextMediaElement.src="playList[currentPlaylistItem" + 1];  
-                }  
-                else {  
-                    nextMediaElement.src="null;"   
-                }  
+    // update our media elements  
+    previousMediaElement.src="currentMediaElement.src;" 
+    currentMediaElement.src="nextMediaElement.src;"  
+    if (currentPlaylistItem < playList.length - 1) {  
+        nextMediaElement.src="playList[currentPlaylistItem" + 1];  
+    }  
+    else {  
+        nextMediaElement.src="null;"   
+    }  
    
-                // Update the media elements' display state and track buttons  
-                updateMediaElements();  
-                updateTrackSkipButtons();  
-            };  
+    // Update the media elements' display state and track buttons  
+    updateMediaElements();  
+    updateTrackSkipButtons();  
+};  
 ```
