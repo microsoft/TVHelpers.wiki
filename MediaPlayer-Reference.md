@@ -636,7 +636,7 @@ The MediaPlayer has set rates for rewinding and fast forwarding. Think of the po
  
 If the media is currently playing and **thumbnailEnabled** is true, this method will pause the current media. The user will see the current location on the timeline represented by thumbnails.  
 
-*Note*
+_Note_
 *Because of the way that rewind functions, you may not start rewinding when you call rewind. If the media is currently fast forwarding at a very fast rate, it will still fast forward, but at a slower rate. Keep in mind that calling this function only decreases the play rate by a single step, regardless of the current play rate.*
 
 **seek(time)**   
@@ -872,8 +872,8 @@ Cancelable 	No
 This event signals a request for a thumbnail corresponding to a specific time in the video. That time is stored in the **eventArgs.currentTime**. This event also contains information about the current playback rate in **eventArgs.playbackRate**.
 In order to update the thumbnail, update the value of thumbnailImage.  
 
-**Note**
-**The currentTime and playbackRate properties in eventArgs are not the same as the current time and playback rate values for the associated video tag. When you are displaying thumbnails during a rewind or fast forward action, the video tag pauses the media and its current time remains unchanged.**
+_Note_
+*The currentTime and playbackRate properties in eventArgs are not the same as the current time and playback rate values for the associated video tag. When you are displaying thumbnails during a rewind or fast forward action, the video tag pauses the media and its current time remains unchanged.*
 
 
 
