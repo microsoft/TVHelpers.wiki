@@ -1,6 +1,6 @@
-The MediaPlayer class can be customized to match the needs and style of your app. Virtually any aspect of the MediaPlayer can be customized.
+The [MediaPlayer](https://github.com/Microsoft/TVHelpers/wiki/MediaPlayer-Reference) class can be customized to match the needs and style of your app. Virtually any aspect of the [MediaPlayer](https://github.com/Microsoft/TVHelpers/wiki/MediaPlayer-Reference) can be customized.
 
-In this section
+###In this section
 
 
 [Providing a New CSS](https://github.com/Microsoft/TVHelpers/wiki/Providing-a-New-CSS)   
