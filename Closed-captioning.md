@@ -1,4 +1,4 @@
-The MediaPlayer uses the standard W3C tracks element. If the MediaPlayer's video tag has track elements, the MediaPlayer will automatically display UI to allow the user to turn on and off captions as well as see which captions are currently enabled.
+The [MediaPlayer](https://github.com/Microsoft/TVHelpers/wiki/MediaPlayer-Reference) uses the standard W3C tracks element. If the [MediaPlayer](https://github.com/Microsoft/TVHelpers/wiki/MediaPlayer-Reference)'s video tag has track elements, the [MediaPlayer](https://github.com/Microsoft/TVHelpers/wiki/MediaPlayer-Reference) will automatically display UI to allow the user to turn on and off captions as well as see which captions are currently enabled.
 
 Below is a code example:
 
@@ -10,4 +10,6 @@ HTML
 `</div>`  
 
 JavaScript
-`var mediaPlayer = new TVJS.MediaPlayer(document.getElementById("myMediaPlayer"));`
+```JavaScript
+var mediaPlayer = new TVJS.MediaPlayer(document.getElementById("myMediaPlayer"));
+```
