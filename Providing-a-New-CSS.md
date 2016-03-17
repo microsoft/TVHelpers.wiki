@@ -8,11 +8,12 @@ This topic provides some tips and guidelines about customizing the CSS of your M
 
 In order to customize the CSS for your app, you need to be familiar with how CSS works. One single element in an application can have several different CSS files imposing style restrictions upon it. CSS follow a hierarchy where the last loaded CSS file is the one that takes precedence. Because of this, you should always load the embedded CSS files first, and your custom CSS files last. The following snippet shows what this might look like. 
 
-`<link href="/css/mediaplayer-1.0.0.0.css" rel="stylesheet" />`  
-`<link href="/css/playback_page.css" rel="stylesheet" />`  
-`<link href="/css/purchasing_page.css" rel="stylesheet" />`  
-`<script src="/js/script.js"></script>`  
-
+```
+<link href="/css/mediaplayer-1.0.0.0.css" rel="stylesheet" />  
+<link href="/css/playback_page.css" rel="stylesheet" />  
+<link href="/css/purchasing_page.css" rel="stylesheet" />  
+<script src="/js/script.js"></script>  
+```
  
 
 In order to override a CSS class, you first need to determine the rule that you want to override. The easiest way to do this is by using the DOM explorer, a tool provided in most modern browsers.
@@ -38,7 +39,7 @@ Figure 1.  MediaPlayer CSS layout
  
 Figure 1 provides an illustration of the CSS classes that make up the MediaPlayer class. This shows you how the different classes interact and lay on top of one another. The following table lists the different classes that you can override to provide a customized experience with your media app. 
 
-The following are the list of classes and descriptions of each class:
+The following are the list of classes and descriptions of each class:  
 **.tv-mediaplayer**  
 The root class of the MediaPlayer class. 
  
@@ -83,9 +84,7 @@ The following code snippet will customize the color of the title and description
 
 
 
-Important 
-
-
-It is important to know that shared apps use 16-235 calibration. This means that the maximum RGB channel (pure white) is 235 and the minimum channel (pure black) is 16. 
+*Important*   
+*It is important to know that shared apps use 16-235 calibration. This means that the maximum RGB channel (pure white) is 235 and the minimum channel (pure black) is 16.* 
  
  
