@@ -39,43 +39,44 @@ height: <number>
 This object represents a fake element currently focused element.
 
 
-Use findNextFocusElement to determine the next element that the automatic focus algorithm would set focus the focus to, based on the current focus and the navigation direction specified in keyCode. 
+Use **findNextFocusElement** to determine the next element that the automatic focus algorithm would set focus the focus to, based on the current focus and the navigation direction specified in keyCode. 
 
-If focusHintRectangle is null, focus is calculated from the currently focused element, moving in the direction specified by keyCode. 
+If **focusHintRectangle** is null, focus is calculated from the currently focused element, moving in the direction specified by keyCode. 
 
-If focusHintRectangle is not null, it must specify the left, top, width, and height of a rectangle that is used as the source location of the focus navigation. Focus is calculated from the specified rectangle, moving in the direction specified by keyCode. 
+If **focusHintRectangle** is not null, it must specify the left, top, width, and height of a rectangle that is used as the source location of the focus navigation. Focus is calculated from the specified rectangle, moving in the direction specified by keyCode. 
 
-findNextFocusElement ignores manual focus overrides set in a data-win-focus property. It returns the next element that would be selected heuristically, regardless of manual focus overrides. 
+**findNextFocusElement** ignores manual focus overrides set in a data-win-focus property. It returns the next element that would be selected heuristically, regardless of manual focus overrides. 
 
-Normally, focus navigation is handled automatically for you. Use findNextFocusElement only if you are doing manual focus handling. See Using Automatic Focus for more information. 
+Normally, focus navigation is handled automatically for you. Use **findNextFocusElement** only if you are doing manual focus handling. See Using Automatic Focus for more information. 
 
 Example
 
 
-The following examples uses findNextFocusElement to determine the best candidate for next focus, and then sets focus to the returned element. 
+The following examples uses **findNextFocusElement** to determine the best candidate for next focus, and then sets focus to the returned element. 
 
 
 
 JavaScript 
-
-`var nextElement = TVJS.DirectionalNavigation.findNextFocusElement("left", null);`  
-`if (nextElement) {`  
-`    nextElement.focus();`  
-`}`  
+```JavaScript
+var nextElement = TVJS.DirectionalNavigation.findNextFocusElement("left", null);
+if (nextElement) {
+    nextElement.focus();
+}
+```
 
  
 
-The following example demonstrates navigating to a page as if focus was coming in from the left of the page. It specifies an off-screen rectangle for focusHintRectangle, and then sets focus to the returned element. 
+The following example demonstrates navigating to a page as if focus was coming in from the left of the page. It specifies an off-screen rectangle for **focusHintRectangle**, and then sets focus to the returned element. 
 
 
 
 JavaScript 
-
-`var nextElement = TVJS.DirectionalNavigation.findNextFocusElement("right", {left: -1, top: -1, width: 1, height: 1});`  
-`if (nextElement) {`  
-`    nextElement.focus();`  
-`}`  
-
+```JavaScript
+var nextElement = TVJS.DirectionalNavigation.findNextFocusElement("right", {left: -1, top: -1, width: 1, height: 1});
+if (nextElement) {
+    nextElement.focus();
+}
+```
  
 
 
@@ -96,16 +97,17 @@ Root element for automatic focus handling. Descendants of the focus root are the
 
 The focus root determines the elements that are considered as targets for automatic focus navigation. Only descendants of the focus root are considered for automatic focus navigation. Setting the focus root restricts the automatic focus algorithm to only look at descendants of the root element when deciding which elements can receive focus in response to navigation events. 
 
-Setting focusRoot to null disables automatic focus handling. To re-enable automatic focus, set focusRoot to an element on the page. 
+Setting **focusRoot** to null disables automatic focus handling. To re-enable automatic focus, set **focusRoot** to an element on the page. 
 
 Example
 
 
 The following example sets the focus root to a container element. Only descendants of the container will be considered for focus navigation. 
 
-
-`var newFocusRoot = document.getElementById("subContainer");`  
-`TVJS.DirectionalNavigation.focusRoot = newFocusRoot;`  
+```JavaScript
+var newFocusRoot = document.getElementById("subContainer");
+TVJS.DirectionalNavigation.focusRoot = newFocusRoot;
+```
 
 
 **keyCodeMap** 
@@ -113,10 +115,12 @@ _Type_  Object
 An object containing 4 arrays, one for each direction: left, right, up, down. Each array has a set of keyCodes that will trigger a focus navigation.
 
 Example:
-`TVJS.DirectionalNavigation.keyCodeMap.left.push(65) // a `  
-`TVJS.DirectionalNavigation.keyCodeMap.right.push(68) // d `  
-`TVJS.DirectionalNavigation.keyCodeMap.up.push(87) // w `  
-`TVJS.DirectionalNavigation.keyCodeMap.down.push(83) // s  `  
+```JavaScript
+TVJS.DirectionalNavigation.keyCodeMap.left.push(65) // a  
+TVJS.DirectionalNavigation.keyCodeMap.right.push(68) // d 
+TVJS.DirectionalNavigation.keyCodeMap.up.push(87) // w 
+TVJS.DirectionalNavigation.keyCodeMap.down.push(83) // s 
+```
 
 ###Events
 **focuschanging**  
@@ -128,22 +132,24 @@ An object containing the following properties:
 * nextFocusElement - An HTMLElement representing the element that is about to receive focus
 * keyCode - The keyCode that initiated the focus movement
 
+```JavaScript
 `function onfocuschanging(eventArgs) { /* Your code */ }`  
 
 // addEventListener syntax
-`TVJS.DirectionalNavigation.addEventListener("focuschanging", onfocuschanging);`  
-`TVJS.DirectionalNavigation.removeEventListener("focuschanging", onfocuschanging);`  
- 
 
-Remarks
+TVJS.DirectionalNavigation.addEventListener("focuschanging", onfocuschanging);
+TVJS.DirectionalNavigation.removeEventListener("focuschanging", onfocuschanging);
+``` 
+
+###Remarks
 
 
-This event is sent immediately before the focus changes. Cancel the event to prevent focus change. To cancel the event, call eventArgs.preventDefault() in your event handler. 
+This event is sent immediately before the focus changes. Cancel the event to prevent focus change. To cancel the event, call **eventArgs.preventDefault()** in your event handler. 
 
-The eventArgs.detail.nextFocusElement property of the event data specifies the next element that will receive the focus. 
+The **eventArgs.detail.nextFocusElement** property of the event data specifies the next element that will receive the focus. 
 
 
 
 _Important_   
-Because the focuschanging event is synchronous, avoid extensive processing in the event handler. Otherwise, the UI may appear unresponsive. If you do need to perform lengthy or extensive processing in response to this event, call setImmediate and pass a function that performs the processing, or use an asynchronous action. 
+*Because the focuschanging event is synchronous, avoid extensive processing in the event handler. Otherwise, the UI may appear unresponsive. If you do need to perform lengthy or extensive processing in response to this event, call setImmediate and pass a function that performs the processing, or use an asynchronous action.*
  
