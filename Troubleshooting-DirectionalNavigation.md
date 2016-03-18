@@ -3,7 +3,7 @@ If directional navigation isn't working properly for you or is producing unexpec
 **No Element Appears to Have Focus**
 
 
-To determine the element that currently has input focus, type document.activeElement in the JavaScript console during a debugging session. See JavaScript Console on MSDN for more information. 
+To determine the element that currently has input focus, type document.activeElement in the JavaScript console during a debugging session. See [JavaScript Console](https://msdn.microsoft.com/en-us/library/dn688631.aspx) on MSDN for more information. 
 
 Some questions to ask are:
 * Is the active element off screen?
@@ -18,7 +18,7 @@ You can also call document.activeElement within your app to programmatically det
 
 
 If you are trying to navigate to an element but focus won't go there, here are a few questions to ask:
-•* Is TVJS.DirectionalNavigation.focusRoot the element you expect it to be? Focus is restricted to elements that are descendants of the focus root. If the element you want to receive focus is not a descendant of the focus root, the element will not receive focus.
+•* Is **TVJS.DirectionalNavigation.focusRoot** the element you expect it to be? Focus is restricted to elements that are descendants of the focus root. If the element you want to receive focus is not a descendant of the focus root, the element will not receive focus.
 * If your element is an <input> element, is it disabled?
 * Are any of the following true? If so, the element is not eligible for automatic focus selection:
     * tab index of zero or −1
@@ -36,5 +36,5 @@ If you are trying to navigate to an element but focus won't go there, here are a
 **findNextFocusElement Returns null**  
 
 
-Verify that the arguments passed into findNextFocusElement are valid. For example, you may have passed in a misspelled keyCode.
+Verify that the arguments passed into **findNextFocusElement** are valid. For example, you may have passed in a misspelled keyCode.
 
