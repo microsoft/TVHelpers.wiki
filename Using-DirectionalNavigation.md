@@ -48,7 +48,8 @@ The focusableSelectors array takes any valid CSS selector as a string.
 
 ###Non-Focusable Elements
 The following elements are considered non-focusable, and will never be given automatic focus. 
-* Elements that have the disabled property set•Elements with a tab index of -1 or undefined
+* Elements that have the disabled property set  
+* Elements with a tab index of -1 or undefined  
 * Elements with a display style of "none"
 * Elements with a visibility style of "hidden"
 * Elements with a height or width of 0
@@ -81,11 +82,11 @@ G H I
 The following HTML:   
     `<div id="E" data-win-focus-left="#D" data-win-focus-right="#F" data-win-focus-up="#B" data-win-focus-up="#D" data-win-focus-down="H"></div>`  
 
-Specifies that, when the `<div>` with id 'E' has the focus: 
-• left will go to the element with id 'D', 
-• right will go to the element with id 'F', 
-• up will go to the element with id 'B', and 
-• down will go to the element with id 'H'. 
+Specifies that, when the `<div>` with id 'E' has the focus:   
+• left will go to the element with id 'D'    
+• right will go to the element with id 'F'    
+• up will go to the element with id 'B'    
+• down will go to the element with id 'H'    
 
 
 Only the specified directions are overridden. For unspecified directions, directional navigation behaves normally. 
