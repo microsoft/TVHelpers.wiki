@@ -28,7 +28,28 @@ mediaPlayer.commands.push(myCustomButton);
 // This code makes sure we call the handler method when the button is clicked.
 myCustomButton.addEventListener("click", handleMyButtonClick, false);
 ```
+You may want to insert your custom button at a specific location. The commands object is an array so you can use the splice method to insert the custom button.   
 
+The following are the indices for the built in buttons:  
+* 0 - replay
+* 1 - Chapter skip back
+* 2 - Previous track
+* 3 - Stop
+* 4 - Time skip back
+* 5 - Play on remote device
+* 6 - Zoom
+* 7 - Audio tracks
+* 8 - Rewind
+* 9 - Play / Pause toggle
+* 10 - Fast forward
+* 11 - Closed captions
+* 12 - Volume
+* 13 - Time skip forward
+* 14 - Chapter skip forward
+* 15 - Next track
+* 16 - Playback rate
+* 17 - Live
+* 18 - Fullscreen
 
 **Hide a Button**
 
