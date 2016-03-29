@@ -34,7 +34,7 @@ In order to override a CSS class, you first need to determine the rule that you 
 
 **MediaPlayer CSS Layout**   
 
-![](https://raw.githubusercontent.com/Microsoft/TVHelpers/master/tvjs/misc/imagesfordocs/mediaplayer_css.png?token=AGFpTFye6sS_pfktbksEcoUFGU2C2zJSks5W2vTkwA%3D%3D)
+![](https://github.com/Microsoft/TVHelpers/blob/master/wiki-images/mediaplayer_css.png)  
 Figure 1.  MediaPlayer CSS layout
  
 Figure 1 provides an illustration of the CSS classes that make up the MediaPlayer class. This shows you how the different classes interact and lay on top of one another. The following table lists the different classes that you can override to provide a customized experience with your media app. 
