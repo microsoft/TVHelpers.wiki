@@ -10,3 +10,6 @@ Shows how to use and customize automatic focus handling in your app.
 
 [Troubleshooting DirectionalNavigation](https://github.com/Microsoft/TVHelpers/wiki/Troubleshooting-DirectionalNavigation)   
 Discusses steps to troubleshoot automatic focus.
+
+[GamepadToKey helper library](https://github.com/Microsoft/TVHelpers/wiki/GamepadToKey)
+Gamepadtokey is a helper library that translates gamepad input into key events. You don't need this file on Microsoft devices, because this translation is already done automatically by the operating system.
