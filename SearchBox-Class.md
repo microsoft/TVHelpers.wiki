@@ -4,7 +4,7 @@ It is important to populate search results as the user types by listening for th
 
 ###Syntax
 
-`var searchBox = TVJS.SearchBox();`    
+`var searchBox = new TVJS.SearchBox();`    
  
 
 ###Constructors
