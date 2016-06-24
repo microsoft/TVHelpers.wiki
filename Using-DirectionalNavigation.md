@@ -80,7 +80,7 @@ D E F
 G H I  
 
 The following HTML:   
-    `<div id="E" data-win-focus-left="#D" data-win-focus-right="#F" data-win-focus-up="#B" data-win-focus-up="#D" data-win-focus-down="H"></div>`  
+    `<div id="E" data-tv-focus-left="#D" data-tv-focus-right="#F" data-tv-focus-up="#B" data-tv-focus-up="#D" data-tv-focus-down="H"></div>`  
 
 Specifies that, when the `<div>` with id 'E' has the focus:   
 • left will go to the element with id 'D'    
