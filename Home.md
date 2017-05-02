@@ -1,4 +1,4 @@
-###Overview
+# Overview
 TVJS is a collection of helper libraries that make it easier to build apps for the TV.
 
 ###[DirectionalNavigation](https://github.com/Microsoft/TVHelpers/wiki/DirectionalNavigation)
