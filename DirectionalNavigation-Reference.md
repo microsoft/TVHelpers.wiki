@@ -1,6 +1,6 @@
 Provides automatic focus handling. 
 
-###Methods   
+### Methods   
 **findNextFocusElement(direction, options)**   
 Programmatically determines the next element that should receive input focus without moving focus.  
 
@@ -89,7 +89,7 @@ See findNextFocusElement
 options  
 See findNextFocusElement  
 
-###Properties
+### Properties
 **focusRoot**  
 _Type_ HTMLElement   
 Root element for automatic focus handling. Descendants of the focus root are the only elements considered for directional navigation.  
@@ -122,7 +122,7 @@ TVJS.DirectionalNavigation.keyCodeMap.up.push(87) // w
 TVJS.DirectionalNavigation.keyCodeMap.down.push(83) // s 
 ```
 
-###Events
+### Events
 **focuschanging**  
 Occurs when the automatic focus algorithm is about to set focus. You can call preventDefault() on the event object to stop the algorithm from settings focus. Or you can hook this event to execute custom code before focus gets set.   
 
@@ -141,7 +141,7 @@ TVJS.DirectionalNavigation.addEventListener("focuschanging", onfocuschanging);
 TVJS.DirectionalNavigation.removeEventListener("focuschanging", onfocuschanging);
 ``` 
 
-###Remarks
+### Remarks
 
 
 This event is sent immediately before the focus changes. Cancel the event to prevent focus change. To cancel the event, call **eventArgs.preventDefault()** in your event handler. 
